@@ -1,0 +1,22 @@
+{
+  "name": "tacticlab-backend",
+  "version": "1.0.0",
+  "description": "TacticLab AI production backend \u2014 Supabase auth/db/storage, Stripe paywall, AI video hook",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "stripe": "^17.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
